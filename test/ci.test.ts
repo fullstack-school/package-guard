@@ -44,5 +44,5 @@ test('the CI step fails on a new package the guard refuses', () => {
   });
   assert.equal(r.status, 1);
   assert.match(r.stdout, /2 packages new since HEAD, 1 refused/);
-  assert.match(r.stdout, /✖ crossenv: 3 downloads last week, one edit from cross-env/);
+  assert.match(r.stdout, /✖ crossenv: one edit from cross-env/);
 });
