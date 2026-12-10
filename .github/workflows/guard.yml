@@ -1,0 +1,18 @@
+# Checks every package the lockfile gains in a pull request.
+# #region workflow
+name: package-guard
+on: pull_request
+jobs:
+  lockfile:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the base branch's lockfile is the comparison
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: node src/ci.ts --base origin/${{ github.base_ref }}
+# #endregion

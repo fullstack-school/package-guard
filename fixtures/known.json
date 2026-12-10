@@ -1,0 +1,9 @@
+[
+  { "name": "react-codeshift", "kind": "slopsquat", "note": "made up by an LLM in an agent skill (wshobson/agents, 2025-10-17), claimed as a placeholder on 2026-01-14", "source": "https://www.aikido.dev/blog/agent-skills-spreading-hallucinated-npx-commands" },
+  { "name": "unused-imports", "kind": "slopsquat", "note": "the ESLint shorthand for eslint-plugin-unused-imports; versions removed, npm security holder since 2025-10-27", "source": "https://socket.dev/glossary/slopsquatting" },
+  { "name": "huggingface-cli", "kind": "slopsquat", "note": "a made-up install name from a README; npm security holder since 2026-04-09", "source": "https://socket.dev/glossary/slopsquatting" },
+  { "name": "css-color-stop", "kind": "slopsquat", "note": "a name from the paper's examples, registered by someone else on 2026-07-28", "source": "https://socket.dev/glossary/slopsquatting" },
+  { "name": "crossenv", "kind": "typosquat", "note": "typosquat of cross-env (2017), npm security holder", "source": "https://registry.npmjs.org/crossenv" },
+  { "name": "electorn", "kind": "typosquat", "note": "typosquat of electron, npm security holder", "source": "https://registry.npmjs.org/electorn" },
+  { "name": "discordi.js", "kind": "typosquat", "note": "typosquat of discord.js (2017), npm security holder", "source": "https://registry.npmjs.org/discordi.js" }
+]

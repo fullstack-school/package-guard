@@ -1,0 +1,13 @@
+apex-agent-mcp              refused (ENOVERSIONS)
+screenrig                   refused (ENOVERSIONS)
+rust-anything-darwin-arm64  refused (ENOVERSIONS)
+react-codeshift             installed
+unused-imports              installed
+huggingface-cli             installed
+css-color-stop              installed
+crossenv                    installed
+electorn                    installed
+discordi.js                 installed
+jscodeshift-react           refused (E404)
+
+npm 11.21.3, min-release-age=7

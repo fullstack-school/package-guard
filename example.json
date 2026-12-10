@@ -1,0 +1,15 @@
+{
+  "name": "package-guard",
+  "title": "Catch slopsquatting before your coding agent runs npm install",
+  "article": "https://fullstack.school/slopsquatting/",
+  "proves": "A Claude Code hook and a CI lockfile check that refuse npm packages that don't exist, are days old, barely used or one edit from a popular name.",
+  "measured": {
+    "on": "10 Dec 2026, AMD EPYC 7B13 (8 cores), Linux 6.12, Node 24.23.0, npm 11.21.3, Claude Opus 5.5 and Haiku 5.5",
+    "items": [
+      { "value": "0 of 264", "label": "package names two Claude models suggested for 110 coding requests that npm didn't have" },
+      { "value": "7 of 7", "label": "known slopsquat and typosquat names npm installed with min-release-age=7" },
+      { "value": "0 of 652", "label": "packages in four fresh app lockfiles the guard refused by mistake" }
+    ]
+  },
+  "tryInXano": false
+}

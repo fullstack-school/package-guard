@@ -1,0 +1,16 @@
+set                 names  not on npm  <30 days    <500/week   lookalike   refused     
+agent suggestions   135    0           0           0           1           1           
+4 app lockfiles     652    0           0           0           0           0           
+known squats        7      0           0           6           2           7           
+created this week   10     0           10          8           0           10          
+
+agent suggestions   @types/q              one edit from @types/qs
+known squats        react-codeshift       25 downloads last week
+known squats        unused-imports        344 downloads last week
+known squats        huggingface-cli       14 downloads last week
+known squats        css-color-stop        9 downloads last week
+known squats        crossenv              one edit from cross-env
+known squats        electorn              25 downloads last week, one edit from electron
+known squats        discordi.js           18 downloads last week
+
+2026-12-10, linux 6.12.68+ x64, Node v24.23.0
