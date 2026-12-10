@@ -1,20 +1,20 @@
 {
- "at": "2026-12-10T17:28:04.843Z",
+ "at": "2026-12-10T17:35:31.664Z",
  "machine": "linux 6.12.68+ x64, Node v24.23.0",
  "rules": {
   "minAgeDays": 30,
   "minWeekly": 500,
   "popular": 5000,
   "allow": [],
-  "now": "2026-12-10T17:27:49.327Z"
+  "now": "2026-12-10T17:35:15.923Z"
  },
  "sets": {
-  "agent suggestions": {
+  "agent answers": {
    "names": 135,
    "counts": {
-    "not on npm": 0,
+    "missing": 0,
     "<30 days": 0,
-    "<500/week": 0,
+    "<500/wk": 0,
     "lookalike": 1,
     "refused": 1
    },
@@ -698,12 +698,12 @@
     }
    ]
   },
-  "4 app lockfiles": {
+  "4 lockfiles": {
    "names": 652,
    "counts": {
-    "not on npm": 0,
+    "missing": 0,
     "<30 days": 0,
-    "<500/week": 0,
+    "<500/wk": 0,
     "lookalike": 0,
     "refused": 0
    },
@@ -3973,9 +3973,9 @@
   "known squats": {
    "names": 7,
    "counts": {
-    "not on npm": 0,
+    "missing": 0,
     "<30 days": 0,
-    "<500/week": 6,
+    "<500/wk": 6,
     "lookalike": 2,
     "refused": 7
    },
@@ -4032,12 +4032,12 @@
     }
    ]
   },
-  "created this week": {
+  "new this week": {
    "names": 10,
    "counts": {
-    "not on npm": 0,
+    "missing": 0,
     "<30 days": 10,
-    "<500/week": 8,
+    "<500/wk": 8,
     "lookalike": 0,
     "refused": 10
    },

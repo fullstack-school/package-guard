@@ -22,11 +22,11 @@ Measured on 10 December 2026 against the live npm registry, on an AMD EPYC 7B13 
 
 ```console
 $ npm run -s measure
-set                 names  not on npm  <30 days    <500/week   lookalike   refused     
-agent suggestions   135    0           0           0           1           1           
-4 app lockfiles     652    0           0           0           0           0           
-known squats        7      0           0           6           2           7           
-created this week   10     0           10          8           0           10          
+set            names missing   <30 days  <500/wk   lookalike refused
+agent answers  135   0         0         0         1         1
+4 lockfiles    652   0         0         0         0         0
+known squats   7     0         0         6         2         7
+new this week  10    0         10        8         0         10
 …
 ```
 

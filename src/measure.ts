@@ -18,23 +18,17 @@ const known = read('../fixtures/known.json') as { name: string; kind: string }[]
 const fresh = read('../fixtures/fresh.json').packages as { name: string }[];
 
 const sets: [string, string[]][] = [
-  ['agent suggestions', [...new Set(runs.flatMap((r) => r.packages))]],
-  ['4 app lockfiles', [...lockfiles]],
+  ['agent answers', [...new Set(runs.flatMap((r) => r.packages))]],
+  ['4 lockfiles', [...lockfiles]],
   ['known squats', known.map((k) => k.name)],
-  ['created this week', fresh.map((f) => f.name)],
+  ['new this week', fresh.map((f) => f.name)],
 ];
 
 const r = rules();
 const look = cached(new URL('../.cache/registry.json', import.meta.url).pathname, fetch, r.popular);
-const cols = [
-  'not on npm',
-  `<${r.minAgeDays} days`,
-  `<${r.minWeekly}/week`,
-  'lookalike',
-  'refused',
-];
+const cols = ['missing', `<${r.minAgeDays} days`, `<${r.minWeekly}/wk`, 'lookalike', 'refused'];
 const pad = (s: string | number, n: number) => String(s).padEnd(n);
-console.log(`${pad('set', 20)}${pad('names', 7)}${cols.map((c) => pad(c, 12)).join('')}`);
+console.log(`${pad('set', 15)}${pad('names', 6)}${cols.map((c) => pad(c, 10)).join('')}`.trimEnd());
 
 const out: Record<string, unknown> = {};
 const details: string[] = [];
@@ -49,15 +43,17 @@ for (const [label, names] of sets) {
     count((m) => checks.lookalike(m, r)),
     verdicts.filter((v) => !v.ok).length,
   ];
-  console.log(`${pad(label, 20)}${pad(names.length, 7)}${row.map((x) => pad(x, 12)).join('')}`);
+  console.log(
+    `${pad(label, 15)}${pad(names.length, 6)}${row.map((x) => pad(x, 10)).join('')}`.trimEnd(),
+  );
   out[label] = {
     names: names.length,
     counts: Object.fromEntries(cols.map((c, i) => [c, row[i]])),
     verdicts,
   };
-  if (label === 'known squats' || label === '4 app lockfiles' || label === 'agent suggestions') {
+  if (label !== 'new this week') {
     for (const v of verdicts.filter((x) => !x.ok || label === 'known squats')) {
-      details.push(`${pad(label, 20)}${pad(v.name, 22)}${v.ok ? 'allowed' : v.reasons.join(', ')}`);
+      details.push(`${pad(label, 15)}${pad(v.name, 18)}${v.ok ? 'allowed' : v.reasons.join(', ')}`);
     }
   }
 }
